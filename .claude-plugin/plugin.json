@@ -14,7 +14,7 @@
   "privacyPolicyUrl": "https://dopanudge.com/privacy",
   "termsOfServiceUrl": "https://dopanudge.com/terms",
   "license": "SEE LICENSE IN LICENSE",
-  "icon": "./assets/nudgie-512x512.png",
+  "icon": "./.claude-plugin/icon.png",
   "keywords": [
     "productivity",
     "focus",
