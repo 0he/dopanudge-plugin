@@ -1,0 +1,26 @@
+{
+  "name": "dopanudge",
+  "description": "DopaNudge for Claude: one small step now, a clear way back later.",
+  "owner": {
+    "name": "Oğuz Erol",
+    "url": "https://dopanudge.com",
+    "email": "yours@dopanudge.com"
+  },
+  "plugins": [
+    {
+      "name": "dopanudge",
+      "displayName": "DopaNudge",
+      "source": "./",
+      "description": "Start one small step, park an idea, ride out an urge and pick up where you stopped, with Nudgie. Optional DopaNudge account, in English and Turkish.",
+      "category": "productivity",
+      "tags": [
+        "focus",
+        "tasks",
+        "urge-surf",
+        "journal",
+        "bilingual"
+      ],
+      "homepage": "https://dopanudge.com/ai-plugin"
+    }
+  ]
+}

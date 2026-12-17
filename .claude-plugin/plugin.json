@@ -1,0 +1,32 @@
+{
+  "name": "dopanudge",
+  "displayName": "DopaNudge",
+  "version": "1.12.1",
+  "description": "Start one small step, park an idea, ride out an urge and pick up where you stopped, with Nudgie. Optional DopaNudge account, in English and Turkish.",
+  "author": {
+    "name": "Oğuz Erol",
+    "url": "https://dopanudge.com",
+    "email": "yours@dopanudge.com"
+  },
+  "homepage": "https://dopanudge.com/ai-plugin",
+  "documentationUrl": "https://dopanudge.com/ai-plugin",
+  "supportUrl": "https://dopanudge.com/contact",
+  "privacyPolicyUrl": "https://dopanudge.com/privacy",
+  "termsOfServiceUrl": "https://dopanudge.com/terms",
+  "license": "SEE LICENSE IN LICENSE",
+  "icon": "./assets/nudgie-512x512.png",
+  "keywords": [
+    "productivity",
+    "focus",
+    "tasks",
+    "urge-surf",
+    "journal"
+  ],
+  "skills": "./skills",
+  "mcpServers": {
+    "dopanudge": {
+      "type": "http",
+      "url": "https://dopanudge.com/mcp"
+    }
+  }
+}
