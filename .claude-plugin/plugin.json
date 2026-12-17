@@ -9,6 +9,7 @@
     "email": "yours@dopanudge.com"
   },
   "homepage": "https://dopanudge.com/ai-plugin",
+  "repository": "https://github.com/0he/dopanudge-plugin",
   "documentationUrl": "https://dopanudge.com/ai-plugin",
   "supportUrl": "https://dopanudge.com/contact",
   "privacyPolicyUrl": "https://dopanudge.com/privacy",
