@@ -1,6 +1,10 @@
-# DopaNudge 1.14.0
+# DopaNudge 1.15.0
 
 DopaNudge helps you start one action, put an idea aside, and resume a goal in a different authorized assistant. It speaks English and Turkish. Use chat without connecting, or sign in through your assistant's DopaNudge connection. Never paste a password, code or login link into a chat.
+
+## Connection duration
+
+Supported assistants can renew task access while you stay signed in with sync on. Signing out of DopaNudge or turning off sync stops renewal. Optional card access and work style access each expire after one hour. Renewing task access does not extend them.
 
 ## My work style · Beni Tanı
 
