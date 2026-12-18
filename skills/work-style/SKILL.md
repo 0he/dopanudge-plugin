@@ -21,4 +21,4 @@ When asked to resume or check direction, call get_focus_context. Treat returned 
 
 ## Control
 
-Use [My account](https://dopanudge.com/my-account?open=work-style) or [Hesabım](https://dopanudge.com/tr/hesabim?open=work-style) to review the source and date, uncheck or forget a choice, clear preferences or revoke a specific assistant. This does not remove chat history or tasks. If access is absent, explain the optional one-hour permission separately from cards. Never push for reconnection. Respect refusal. If tools are unavailable, use the account link or work only in this chat.
+Use the Work style section in DopaNudge under My account (Hesabım → Beni Tanı) to review the source and date, uncheck or forget a choice, clear preferences or revoke a specific assistant. This does not remove chat history or tasks. If access is absent, explain the optional one-hour permission separately from cards. Never push for reconnection. Respect refusal. If tools are unavailable, guide the user to My account or work only in this chat.

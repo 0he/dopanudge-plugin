@@ -1,4 +1,4 @@
-# DopaNudge 1.15.0
+# DopaNudge 1.15.1
 
 DopaNudge helps you start one action, put an idea aside, and resume a goal in a different authorized assistant. It speaks English and Turkish. Use chat without connecting, or sign in through your assistant's DopaNudge connection. Never paste a password, code or login link into a chat.
 
@@ -29,8 +29,8 @@ Use the same DopaNudge account in both assistants. The optional card permission 
 ## Install
 
 - **ChatGPT and Codex:** open Plugins, find DopaNudge, add it, then send “Connect my DopaNudge account.”
-- **Claude Code:** `/plugin marketplace add <this folder or repository>`, then `/plugin install dopanudge@dopanudge`. The first account tool call opens the DopaNudge sign-in. You can also run `/mcp`, pick DopaNudge and choose Authenticate.
-- **Claude apps:** add DopaNudge under Settings, Connectors with the address https://dopanudge.com/mcp, then Connect. Never add the same connector twice. Use a new conversation after loading updated skills.
+- **Claude Code:** Select DopaNudge in the plugin directory. For account access, open the MCP menu, select DopaNudge and choose Authenticate.
+- **Claude apps:** Open Plugins, find DopaNudge marked Connector & skills and choose Add. Under Connectors, choose Connect if needed. If Connected is already shown, keep that connection. Start a new conversation to use the skills.
 - **Google Antigravity:** install the plugin, then open Customizations, Installed, DopaNudge and choose Authenticate.
 
 The server also offers ready prompts: one tiny step, Urge Surf, day tour, sort my thoughts, where did I leave off, draft a routine and check my goal. Prompt availability depends on the client.
