@@ -1,0 +1,44 @@
+name: Publish DopaNudge 1.15.1 to the MCP Registry
+"on":
+  push:
+    branches: ["mcp-registry/dopanudge-1.15.1"]
+permissions: {}
+concurrency: dopanudge-registry-1-15-1
+jobs:
+  publish:
+    if: github.repository == '0he/dopanudge-plugin' && github.ref == 'refs/heads/mcp-registry/dopanudge-1.15.1'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 4
+    permissions:
+      id-token: write
+    steps:
+      - name: Verify the release and the remote server description
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl -fsSL --retry 2 --max-time 60 -o publisher.tgz https://github.com/modelcontextprotocol/registry/releases/download/v1.8.39/mcp-publisher_linux_amd64.tar.gz
+          echo "df2520b60945e54538e966cd5f62c35e0cfea254a6b460043adf6cda3582bd29  publisher.tgz" | sha256sum -c -
+          tar xzf publisher.tgz mcp-publisher
+          cat > server.json <<'JSON'
+          {
+            "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+            "name": "io.github.0he/dopanudge",
+            "title": "DopaNudge",
+            "description": "Choose one small next step, plan a routine and resume work with DopaNudge.",
+            "version": "1.15.1",
+            "websiteUrl": "https://dopanudge.com/ai-plugin",
+            "remotes": [
+              {
+                "type": "streamable-http",
+                "url": "https://dopanudge.com/mcp"
+              }
+            ]
+          }
+          JSON
+          ./mcp-publisher validate server.json
+      - name: Publish using the repository owner's short-lived identity
+        shell: bash
+        run: |
+          set -euo pipefail
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish --skip-existing server.json
